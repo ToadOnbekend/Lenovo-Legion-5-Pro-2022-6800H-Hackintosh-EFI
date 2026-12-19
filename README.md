@@ -23,7 +23,8 @@ This list only lists working features, features not listed are either not workin
  - [X] Battery readings + use laptop on battery
  
  # Note
- - Install Radeonized after MacOS is installed. Disable ```RembrandtGPU.kext``` before installing.
+ - Use \'Hybrid Graphics\' option in bios, the dGPU will not work and is disabled using ```SSDT-NoHybGfx.aml```.
+ - Install Radeonized after MacOS is installed. Disable ```RembrandtGPU.kext``` and enable ```SSDT-GPU-SPOOF.aml``` before installing. You must disable ```SSDT-GPU-SPOOF.aml``` after installing to let Radeonized work.
  - Install [HeliPort](https://openintelwireless.github.io/HeliPort/) inside MacOS to get WiFi working. 
  - Edit the ```config.plist``` with your own: Serial, ROM, etc. You could use: [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) and replace the multiple \'X\'-es found under ```PlatformInfo```. 
  - Raise iGPU's video memory in bios to 4 GB or higher (use: [Smokeless UMAF](https://github.com/DavidS95/Smokeless_UMAF) to raise to 8GB).

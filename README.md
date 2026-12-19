@@ -23,7 +23,7 @@ This list only lists working features, features not listed are either not workin
  # Note
  - Install Radeonized after MacOS is installed. Disable ```RembrandtGPU.kext``` before installing.
  - Install [HeliPort](https://openintelwireless.github.io/HeliPort/) inside MacOS to get WiFi working. 
- - Edit the ```config.plist``` with your own Serial, ROM, etc. You could use: [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) and  replace the \'X\' under ```PlatformInfo```. 
+ - Edit the ```config.plist``` with your own: Serial, ROM, etc. You could use: [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) and  replace the \'X\' under ```PlatformInfo```. 
  - Raise iGPU's video memory in bios to 4 GB or higher (use: [Smokeless UMAF](https://github.com/DavidS95/Smokeless_UMAF) to raise to 8GB).
  - To control the 6800H CPU, install: (AMD Power Gadget)[https://github.com/trulyspinach/SMCAMDProcessor] after installing MacOS.
 

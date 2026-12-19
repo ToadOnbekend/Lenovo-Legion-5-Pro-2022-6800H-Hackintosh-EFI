@@ -1,5 +1,7 @@
 # Lenovo-Legion-5-Pro-2022-6800H-Hackintosh-EFI
-I have built an EFI allowing my Legion 5 Pro 2022 (6800H) to boot in MacOS macOS Sequoia (15)
+![MacOS 15 running on Lenovo Legion](HackintoshLegion.jpg)
+
+I have built an EFI allowing my Legion 5 Pro 2022 (6800H) to boot in MacOS Sequoia (15).
 
 # Disclaimer
 This EFI is only for the ```Lenovo Legion 5 Pro 2022 (6800H, with RTX 3070)``` also know as: ```Legion 5 Pro 16ARH7H```. I am NOT responsible for any harm you cause to your device.

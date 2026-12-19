@@ -1,5 +1,5 @@
 # Lenovo-Legion-5-Pro-2022-6800H-Hackintosh-EFI
-![MacOS 15 running on Lenovo Legion](HackintoshLegion.jpg)
+<img src="HackintoshLegion.jpg" alt="MacOS 15 running on Lenovo Legion" width="900"/>
 
 I have built an EFI allowing my Legion 5 Pro 2022 (6800H) to boot in MacOS Sequoia (15).
 

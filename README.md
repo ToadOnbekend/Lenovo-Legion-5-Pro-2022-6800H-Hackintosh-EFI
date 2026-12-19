@@ -13,7 +13,7 @@ This list only lists working features, features not listed are either not workin
  - [x] Touch pad
  - [x] USB ports + USB-C ports
  - [x] Ethernet
- - [x] Metal acceleration (Radeon 680m only, requires: [Radeonized](https://github.com/FranciumOS-org/Radeonized))
+ - [x] Metal 3 acceleration (Radeon 680m only, requires: [Radeonized](https://github.com/FranciumOS-org/Radeonized))
  - [x] WiFi (Requires: [itlwm](https://github.com/OpenIntelWireless/itlwm))
  - [x] Integrated camera
  - [x] Bluetooth

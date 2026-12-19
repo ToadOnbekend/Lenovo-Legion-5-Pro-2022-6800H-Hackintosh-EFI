@@ -20,6 +20,7 @@ This list only lists working features, features not listed are either not workin
  - [x] Sound on: Internal speakers + AUX
  - [x] Microphone, also on AUX
  - [x] Apple account
+ - [X] Battery readings + use laptop on battery
  
  # Note
  - Install Radeonized after MacOS is installed. Disable ```RembrandtGPU.kext``` before installing.
